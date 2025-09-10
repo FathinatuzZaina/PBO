@@ -2,7 +2,73 @@
 # Fathinatuz Zaina (2409116016)
 ## Deskripsi
 Program ini dibuat guna untuk mengelola data pendonor darah.
-Dengan program ini, pengguna dapat melakukan operasi dasar CRUD (Create, Read, Update, Delete) pada data pendonor darah.
+Dengan program ini, pengguna dapat melakukan operasi dasar CRUD (Create, Read, Update, Delete) pada data pendonor darah, meliputi:
+1. Menambahkan data pendonor baru.
+2. Menampilkan daftar pendonor yang sudah tersimpan.
+3. Mengupdate data pendonor tertentu.
+4. Menghapus data pendonor.
+5. Keluar dari program.
+
+## Alur Program
+Program dimulai dengan menampilkan menu utama berupa pilihan:
+1. Menambah Data Pendonor
+2. Menampilkan Data Pendonor
+3. Update Data Pendonor
+4. Hapus Data Pendonor
+5. Keluar
+
+Pengguna memilih menu dengan memasukkan angka (1–5). Input ini diproses menggunakan struktur switch-case.
+
+<img width="769" height="196" alt="Screenshot 2025-09-10 224907" src="https://github.com/user-attachments/assets/5102a46e-39dc-4400-953b-178da8a6ebb0" />
+
+Menu 1 (Menambahkan Data Pendonor):
+1. Program meminta pengguna memasukkan nama, umur, dan golongan darah.
+2. Data baru disimpan dalam ArrayList<Donor> menggunakan constructor Donor.
+3. Program menampilkan pesan bahwa data berhasil ditambahkan.
+
+<img width="540" height="146" alt="image" src="https://github.com/user-attachments/assets/7a0aac82-0959-4e3b-8380-fbe571de1fda" />
+
+Menu 2 (Tampilkan Data):
+1. Program mengecek apakah daftar donor kosong atau tidak.
+2. Jika kosong, muncul pesan belum ada data.
+
+<img width="457" height="123" alt="image" src="https://github.com/user-attachments/assets/b0ef8134-df95-4f31-ac79-51addc5f532f" />
+
+Jika ada data, program menampilkan seluruh daftar donor beserta nama, umur, dan golongan darah.
+
+<img width="753" height="120" alt="image" src="https://github.com/user-attachments/assets/03a1273d-83ad-4450-8000-c8a577d27769" />
+
+Menu 3 (Update Data):
+Program menampilkan daftar donor yang ada.
+   
+<img width="336" height="100" alt="image" src="https://github.com/user-attachments/assets/c8713226-c79c-46f5-860d-1f743b7172bc" />
+
+Pengguna memilih nomor data donor yang ingin diperbarui.
+
+<img width="509" height="34" alt="image" src="https://github.com/user-attachments/assets/3b07ed36-fb8c-432e-a699-d616cd1ff42b" />
+
+Jika nomor valid, pengguna diminta memasukkan nama, umur, dan golongan darah baru.
+
+<img width="443" height="81" alt="image" src="https://github.com/user-attachments/assets/89cc1fe5-3043-4163-9d50-a9870056de6c" />
+
+Data donor diperbarui di ArrayList dengan data yang baru.
+
+Menu 4 (Hapus Data):
+Program menampilkan daftar donor yang ada.
+
+<img width="306" height="107" alt="image" src="https://github.com/user-attachments/assets/8f8f0e63-e302-4ea1-a70d-9eb87f2cc162" />
+
+Pengguna memilih nomor data donor yang ingin dihapus.
+
+<img width="517" height="52" alt="image" src="https://github.com/user-attachments/assets/3e8f7be7-edfb-4ffe-9f8c-3c04a33a6cf3" />
+
+Jika nomor valid, data tersebut dihapus dari ArrayList.
+
+Menu 5 (Keluar):
+Program menampilkan pesan terima kasih dan perulangan berhenti.
+
+<img width="817" height="130" alt="image" src="https://github.com/user-attachments/assets/85d6d5c3-041a-44e9-b5bc-29e959fb856c" />
+
 ## Source Code
     /*
      * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
