@@ -1,4 +1,8 @@
-# PBO
+# PBO Post Test 1
+# Fathinatuz Zaina (2409116016)
+## Deskripsi
+Program ini dibuat guna untuk mengelola data pendonor darah.
+Dengan program ini, pengguna dapat melakukan operasi dasar CRUD (Create, Read, Update, Delete) pada data pendonor darah.
 ## Source Code
     /*
      * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
